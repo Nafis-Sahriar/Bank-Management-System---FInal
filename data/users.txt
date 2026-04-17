@@ -1,0 +1,2 @@
+1,Nafis,nafis@gmail.com,1234,CUSTOMER
+1,Nafis,nafis@gmail.com,1234,CUSTOMER
